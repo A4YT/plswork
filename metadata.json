@@ -1,0 +1,6 @@
+{
+  "name": "Plus Two Desk — Kerala HSE Study Hub",
+  "description": "Personal Kerala Plus Two (Class 12) Commerce & Languages study platform with chapter-wise quizzes, Christmas, Model, and Public Exam PYQs, friends leaderboard, and question upload.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,19 @@
+{
+  "questions": [
+    {
+      "subject": "Economics",
+      "chapter": "Money and Banking",
+      "section_type": "Model Exam",
+      "question_text": "Which institution acts as the lender of last resort in India?",
+      "options": [
+        "Reserve Bank of India",
+        "State Bank of India",
+        "NABARD",
+        "SEBI"
+      ],
+      "correct_index": 0,
+      "explanation": "The Reserve Bank of India (RBI) acts as the lender of last resort to commercial banks during liquidity crises.",
+      "source_year": "Model 2025"
+    }
+  ]
+}
